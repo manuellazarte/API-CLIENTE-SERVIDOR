@@ -1,10 +1,4 @@
-# MarkItDown API - Proyecto Final Redes de Datos
-
-**Universidad Nacional de Rosario**  
-**Facultad de Ciencias Exactas, Ingeniería y Agrimensura**  
-**Asignatura:** IA3.5 Redes de Datos  
-**Carrera:** Tecnicatura Universitaria en Inteligencia Artificial  
-**Proyecto:** "Comunicación API Cliente-Servidor"  
+# MarkItDown API
 
 ## Descripción General
 El objetivo del trabajo es desarrollar una comunicación API Cliente-Servidor entre dos host, donde el host utilizado como servidor pueda almacenar datos en un archivo tipo JSON y procesar consulta y modificaciones a los mismos y el host utilizado como cliente realizar esas consultas y modificaciones. 
@@ -82,3 +76,12 @@ Inicie el cliente ejecutando el siguiente comando:
 ```bash
 python cliente.py
 ```
+
+## Contexto Académico
+
+Proyecto final de Redes de Datos de la Tecnicatura Universitaria en Inteligencia Artificial — Universidad Nacional de Rosario.
+
+Proyecto desarrollado en grupo por:
+
+* Manuel Lazarte
+* Agustín Larrubia
