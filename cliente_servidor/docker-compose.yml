@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  api_server:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    container_name: markitdown_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/data
+    restart: always

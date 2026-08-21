@@ -1,0 +1,60 @@
+{
+    "files": [
+        {
+            "id": 4,
+            "original_name": "01 _ Protocolos y modelos de una red.pdf",
+            "md_name": "convertido.md",
+            "status": "converted",
+            "upload_date": "2026-06-27T23:18:04.264505Z",
+            "size_kb": 1298
+        },
+        {
+            "id": 5,
+            "original_name": "[RdD - TUIA] 2025 1C Proyecto Final_ comunicaci\u00f3n API Cliente-Servidor.pdf",
+            "md_name": "5_[RdD - TUIA] 2025 1C Proyecto Final_ comunicaci\u00f3n API Cliente-Servidor.pdf.md",
+            "status": "converted",
+            "upload_date": "2026-06-27T23:19:28.601274Z",
+            "size_kb": 82
+        },
+        {
+            "id": 6,
+            "original_name": "Archivos JSON.pdf",
+            "md_name": "6_Archivos JSON.pdf.md",
+            "status": "converted",
+            "upload_date": "2026-06-27T23:20:52.695207Z",
+            "size_kb": 47
+        },
+        {
+            "id": 7,
+            "original_name": "[RdD - TUIA] Modelo de Informe del TP.pdf",
+            "md_name": "7_[RdD - TUIA] Modelo de Informe del TP.pdf.md",
+            "status": "converted",
+            "upload_date": "2026-06-27T23:21:10.015482Z",
+            "size_kb": 80
+        },
+        {
+            "id": 8,
+            "original_name": "REST API.pdf",
+            "md_name": "8_REST API.pdf.md",
+            "status": "converted",
+            "upload_date": "2026-06-27T23:21:39.211581Z",
+            "size_kb": 592
+        },
+        {
+            "id": 9,
+            "original_name": "C\u00f3mo crear una API en Python (1).pdf",
+            "md_name": "9_C\u00f3mo crear una API en Python (1).pdf.md",
+            "status": "converted",
+            "upload_date": "2026-07-07T14:23:51.222020Z",
+            "size_kb": 200
+        },
+        {
+            "id": 10,
+            "original_name": "ExpedienteDigital - 2026-07-07T100736.503 (1).pdf",
+            "md_name": "10_ExpedienteDigital - 2026-07-07T100736.503 (1).pdf.md",
+            "status": "converted",
+            "upload_date": "2026-07-07T14:26:05.362297Z",
+            "size_kb": 80507
+        }
+    ]
+}
